@@ -1,4 +1,3 @@
-# Tested on:
 #### NeoBlizzard
 - macOS: 10.15.7
 - SMBIOS: MacBookPro8,1
