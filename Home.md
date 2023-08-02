@@ -1,5 +1,5 @@
 > [!WARNING]  
-Before you proceed any further, you, the reader and a probable user of this EFI, accept that all changes that you are willing to perform on your personal  G570 computer are at your own risk, and that I will NOT BE HELD RESPONSIBLE if you managed to summon a nuke to your location or if you managed to bring world peace by letting aliens take over our planet... (the irony) That said, if your G570's specifications are as accurate as mine, it shouldn't be a 
+> Before you proceed any further, you, the reader and a probable user of this EFI, accept that all changes that you are willing to perform on your personal  G570 computer are at your own risk, and that I will NOT BE HELD RESPONSIBLE if you managed to summon a nuke to your location or if you managed to bring world peace by letting aliens take over our planet... (the irony) That said, if your G570's specifications are as accurate as mine, it shouldn't be a 
 problem using this EFI OOTB. Adapt this EFI to your laptop with due diligence and use responsibly.
 
 Welcome to the Lenovo-G570-Hackintosh wiki!
