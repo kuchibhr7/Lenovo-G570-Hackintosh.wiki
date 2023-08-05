@@ -4,6 +4,7 @@ The above step is important as (in my experience) the NVRAM patch works only whe
 - IMAC SMBIOS DOESN'T WORK PROPERLY, DON'T EVER TRY TO GET SUPPORT, IT'S UNUSABLE
 - To fix sleep, use XOSI SSDT. However, sleep acts weird. When the device is woke up post sleep, it boots back to BIOS and then to OS.
 (Maybe it doesn't know the boot drive UUID?) 
+- If you are in a situation where you need to use this machine for a while, it is highly suggested to max out the RAM to 8GB to prevent unnecessary bottlenecks.
 - All SSDTs are compiled. No prebuilts were used.
 Fixed SMBusPCI, NumLockIndicator, ECRW on YogaSMC with battery notifier when Conservative mode is enabled (Thanks to oc-little guide)
 - Thanks to 1Revenger1 for ultimate fixes to the Synaptics touchpad. However, Touchpad is wonky for a while after booting. Eventually works good.
