@@ -1,4 +1,3 @@
-## Desktop and General
 ### OpenCore Booting
 - [✔️] Correct OS choices shown in OpenCore Menu/GUI
 - [✔️] Keyboard shortcuts working (only USB external keyboard, not native PS/2)
