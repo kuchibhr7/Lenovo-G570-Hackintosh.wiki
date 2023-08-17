@@ -16,7 +16,7 @@
 - [✔️] Backlight setting
 
 ### Graphics Acceleration
-#### Dedicated GPU:
+#### Dedicated GPU
 - [❌] Radeon HD 6370M [Tested by incycledream]
 - [?] NVIDIA GeForce GT 410M [not tested]
 #### iGPU
