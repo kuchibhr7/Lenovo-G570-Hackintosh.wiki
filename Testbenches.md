@@ -1,4 +1,4 @@
-#### NeoBlizzard
+#### NeoBlizzard (Sold due to priorities)
 - macOS: 10.15.7
 - SMBIOS: MacBookPro8,1
 - CPU: Intel Core i3 2310M
