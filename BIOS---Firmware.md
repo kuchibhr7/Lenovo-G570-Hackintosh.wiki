@@ -9,8 +9,8 @@ Lenovo did a good job with writing the BIOS firmware. There exists MAT support a
 
 Speaking of things that are absent, this firmware implements a Whitelist for WiFi cards. If you can find a decent Mini-PCIe WiFi card that can work with both OS X and this laptop, don't forget to flash the [modded BIOS](https://github.com/NeoBlizzard-verbose/Lenovo-G570-Hackintosh/blob/main/Lenovo_G570_G470_40CN33WW_V2.19_ADV_NWL.rar) to get rid of the Whitelist _and_ also access advanced BIOS settings.
 
-### BIOS changes:
-<TBA>
+### Advanced BIOS edits
+TBA
 
 ### UI / UX
 * Boot chime enabled 🎵
@@ -18,5 +18,3 @@ Speaking of things that are absent, this firmware implements a Whitelist for WiF
 * The in-built PS/2 Keyboard does not work in OpenCore boot menu. Internal trackpad and external keyboard/mouse work fine. Also, when any key is pressed using the inbuilt keyboard, the touchpad freezes.
 * Resolution and inbuilt keyboard works properly if OpenCore is booted from EDK DUET older than 2020. (See cheatsheet below)
 # <img src="https://raw.githubusercontent.com/NeoBlizzard-verbose/Lenovo-G570-Hackintosh/main/Quick%20Table-1_EDIT_1.png">
-
-
